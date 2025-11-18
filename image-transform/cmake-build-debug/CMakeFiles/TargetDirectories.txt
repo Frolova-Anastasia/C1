@@ -1,0 +1,3 @@
+C:/Users/af063/CLionProjects/image-transform/cmake-build-debug/CMakeFiles/image_transform.dir
+C:/Users/af063/CLionProjects/image-transform/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/af063/CLionProjects/image-transform/cmake-build-debug/CMakeFiles/rebuild_cache.dir
